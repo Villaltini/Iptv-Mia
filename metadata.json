@@ -1,0 +1,6 @@
+{
+  "name": "Pulso TV",
+  "description": "Reproductor IPTV fluido para listas M3U y M3U8 con reproductor integrado y selector de canales en vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

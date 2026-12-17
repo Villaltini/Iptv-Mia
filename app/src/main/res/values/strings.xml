@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Pulso TV</string>
+    <string name="tagline">IPTV fluido en vivo</string>
+
+    <string name="onboarding_title">Conecta tu lista IPTV</string>
+    <string name="onboarding_subtitle">Pega una URL M3U/M3U8, el contenido de tu lista o importa un archivo desde tu celular.</string>
+    <string name="input_label_name">Nombre de la lista (opcional)</string>
+    <string name="input_placeholder_name">Ej. Canales HD</string>
+    <string name="input_label_source">Enlace M3U / M3U8 o contenido de lista</string>
+    <string name="input_placeholder_source">https://ejemplo.com/lista.m3u8 o #EXTM3U…</string>
+    <string name="action_paste">Pegar</string>
+    <string name="action_clear">Limpiar</string>
+    <string name="action_load_playlist">Cargar canales</string>
+    <string name="action_import_file">Importar archivo .m3u / .m3u8</string>
+    <string name="action_try_public">Probar canales públicos abiertos</string>
+    <string name="loading_playlist">Analizando lista y preparando canales…</string>
+
+    <string name="playlists_title">Mis listas</string>
+    <string name="action_add_playlist">Agregar lista</string>
+    <string name="action_refresh_playlist">Actualizar lista</string>
+    <string name="action_delete_playlist">Eliminar lista</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_retry">Reintentar</string>
+
+    <string name="search_placeholder">Buscar canal o categoría…</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_favorites">Favoritos</string>
+    <string name="channels_count_format">%1$d canales</string>
+    <string name="no_channels_found">No encontramos canales con ese filtro.</string>
+    <string name="no_favorites_yet">Aún no tienes canales favoritos. Toca el corazón en cualquier canal.</string>
+
+    <string name="badge_live">EN VIVO</string>
+    <string name="badge_playing">REPRODUCIENDO</string>
+    <string name="player_select_channel_hint">Selecciona un canal para iniciar la reproducción</string>
+    <string name="player_connecting">Conectando señal en vivo…</string>
+    <string name="player_buffering">Cargando transmisión fluida…</string>
+    <string name="player_error_title">No se pudo reproducir este canal</string>
+    <string name="player_error_subtitle">El enlace puede estar caído, restringido por región o sin conexión.</string>
+
+    <string name="cd_play_pause">Reproducir o pausar</string>
+    <string name="cd_previous_channel">Canal anterior</string>
+    <string name="cd_next_channel">Siguiente canal</string>
+    <string name="cd_fullscreen">Pantalla completa</string>
+    <string name="cd_exit_fullscreen">Salir de pantalla completa</string>
+    <string name="cd_aspect_ratio">Cambiar ajuste de pantalla</string>
+    <string name="cd_mute">Silenciar o activar audio</string>
+    <string name="cd_tracks">Audio y subtítulos</string>
+    <string name="cd_channel_drawer">Lista de canales</string>
+    <string name="cd_favorite">Marcar como favorito</string>
+    <string name="cd_back">Volver</string>
+
+    <string name="scale_fit">Ajustar</string>
+    <string name="scale_crop">Llenar</string>
+    <string name="tracks_title">Pistas y calidad</string>
+    <string name="tracks_audio">Audio</string>
+    <string name="tracks_subtitles">Subtítulos</string>
+    <string name="tracks_video">Calidad de video</string>
+    <string name="tracks_auto">Automático</string>
+    <string name="tracks_off">Desactivado</string>
+
+    <string name="error_empty_input">Ingresa una URL M3U/M3U8 o pega el contenido de la lista.</string>
+    <string name="error_no_channels">No se encontraron canales válidos en la lista ingresada.</string>
+    <string name="error_network">No pudimos descargar la lista. Verifica la URL o tu conexión.</string>
+    <string name="clipboard_empty">El portapapeles está vacío.</string>
+    <string name="playlist_updated">Lista actualizada correctamente.</string>
+</resources>
